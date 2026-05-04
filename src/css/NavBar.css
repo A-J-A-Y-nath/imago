@@ -1,0 +1,26 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 30px;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.navbar h2 {
+  color: #38bdf8;
+}
+
+.navbar a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+}
